@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use file-sentinel in your research or work, please cite it as below."
+title: "file-sentinel"
+authors:
+  - family-names: "Elugam"
+    given-names: "Aman"
+    alias: "amanvicky"
+repository-code: "https://github.com/amanvicky/file-sentinel"
+url: "https://github.com/amanvicky/file-sentinel"
+abstract: "A defensive real-time trap for scanners and brute-forcers: fake SSH banner, telnet-style login and HTTP service, live attack feed, and JSONL forensics."
+keywords:
+  - honeypot
+  - intrusion-detection
+  - blue-team
+  - cybersecurity
+  - python
